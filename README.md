@@ -52,35 +52,43 @@
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=guljarhussain0560&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=guljarhussain0560&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=guljarhussain0560&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://streak-stats.demolab.com?user=guljarhussain0560&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=guljarhussain0560&theme=tokyonight&hide_border=true&layout=compact)
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guljarhussain0560&theme=tokyonight&hide_border=true&layout=compact&langs_count=10"/>
 
 </div>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 GitHub Achievements
 
-![](https://github-profile-trophy.vercel.app/?username=guljarhussain0560&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=guljarhussain0560&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10"/>
+
+</div>
 
 ---
 
-# 📈 Contribution Graph
+# 📈 Contribution Activity
 
-[![Guljar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=guljarhussain0560&theme=tokyo-night)](https://github.com/guljarhussain0560)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=guljarhussain0560&theme=tokyo-night&hide_border=true&area=true)](https://github.com/guljarhussain0560)
 
+---
 
+# 👀 Profile Visitors
 
-# 👀 Profile Views
+<div align="center">
 
-![](https://komarev.com/ghpvc/?username=guljarhussain0560&style=for-the-badge&color=0e75b6)
+<img src="https://komarev.com/ghpvc/?username=guljarhussain0560&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS"/>
+
+</div>
 
 ---
 
